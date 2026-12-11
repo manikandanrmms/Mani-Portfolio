@@ -1,4 +1,4 @@
-const API_BASE = window.MANI_API_BASE || 'http://127.0.0.1:8000';
+const API_BASE = 'https://mani-career-intelligence-api.onrender.com';
 const $ = id => document.getElementById(id);
 let tailored = null;
 $('chooseFile').addEventListener('click', () => $('resumeFile').click());
