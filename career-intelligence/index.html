@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mani Career Intelligence</title><link rel="stylesheet" href="styles.css"></head>
+<body><div class="shell"><header><div class="brand"><div class="logo">MC</div><div><b>Mani Career Intelligence</b><small>Your personal AI career workspace</small></div></div><span class="pill">PRIVATE WORKSPACE</span></header>
+<main><section class="intro"><div class="eyebrow">CAREER INTELLIGENCE · 01</div><h1>Make every application<br><em>count.</em></h1><p>Tailor your resume to each opportunity using your real experience. Review the evidence, then download a company-specific Word or PDF resume.</p></section>
+<div class="layout"><section class="panel form-panel"><div class="panel-title"><div><span class="step">01 / JOB DETAILS</span><h2>Target opportunity</h2></div><span class="icon">↗</span></div>
+<label for="company">Company name</label><input id="company" placeholder="e.g. Microsoft" autocomplete="organization">
+<label for="role">Target job title</label><input id="role" value="Product Owner" placeholder="e.g. Senior Product Owner">
+<label for="jd">Job description</label><textarea id="jd" rows="10" placeholder="Paste the complete job description here..."></textarea>
+<div class="panel-title resume-title"><div><span class="step">02 / YOUR EXPERIENCE</span><h2>Master resume</h2></div></div>
+<div class="upload" id="dropzone"><input id="resumeFile" type="file" accept=".docx,.pdf,.txt" hidden><div class="upload-icon">↑</div><b id="fileName">Upload your master resume</b><small>DOCX, PDF or TXT · Max 8 MB</small><button type="button" class="button secondary" id="chooseFile">Choose file</button></div>
+<label for="resumeText">Or paste resume text</label><textarea id="resumeText" rows="8" placeholder="Paste your complete master resume text here..."></textarea>
+<button id="generate" class="button primary full">✦ Analyse & tailor my resume</button><p class="privacy">Your API key stays on the backend. Your master resume is not changed by this process.</p>
+</section>
+<section class="panel result-panel"><div class="panel-title"><div><span class="step">03 / AI ANALYSIS</span><h2>Tailored result</h2></div><span class="status" id="status">Waiting for input</span></div>
+<div id="empty" class="empty"><div class="empty-symbol">✧</div><h3>Your next application starts here</h3><p>Add a company, job description and master resume. The AI will identify matching evidence, highlight gaps and prepare a tailored draft.</p><div class="mini-list"><span>✓ Evidence-based rewriting</span><span>✓ Missing keyword report</span><span>✓ DOCX + PDF export</span></div></div>
+<div id="results" hidden><div class="result-head"><div><span class="step">TAILORED FOR</span><h3 id="resultCompany"></h3><p id="resultRole"></p></div><div class="match-chip" id="matchChip">AI REVIEW</div></div><p id="assessment" class="assessment"></p><div class="metrics"><div><b id="matchedCount">0</b><small>Matched terms</small></div><div><b id="missingCount">0</b><small>Missing terms</small></div><div><b id="gapCount">0</b><small>Evidence gaps</small></div></div>
+<div class="report-block"><h4>Matched keywords</h4><div id="matched" class="tags"></div></div><div class="report-block"><h4>Missing keywords</h4><div id="missing" class="tags muted-tags"></div></div><div class="report-block"><h4>Evidence gaps to review</h4><ul id="gaps"></ul></div><div class="report-block"><h4>Resume preview</h4><div id="preview" class="preview"></div></div>
+<div class="downloads"><button id="downloadDocx" class="button primary">↓ Download Word</button><button id="downloadPdf" class="button secondary">↓ Download PDF</button></div><p class="filename" id="filename"></p></div>
+</section></div><footer>Built for your career journey · AI suggestions must be reviewed before applying.</footer></main></div><script src="app.js"></script></body></html>
